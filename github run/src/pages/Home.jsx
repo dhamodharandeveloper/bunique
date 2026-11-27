@@ -6,11 +6,9 @@ import { uploadUrl, DEMO_IMAGE } from '../utils/image';
 
 const Home = () => {
   const [data, setData] = useState({ banners: [], categories: [], newArrivals: [], bestSellers: [], featured: [] });
-  const [settings, setSettings] = useState({});
 
   useEffect(() => {
     api.get('/home').then(res => setData(res.data)).catch(() => {});
-    api.get('/settings').then(res => setSettings(res.data)).catch(() => {});
   }, []);
 
   const testimonials = [
@@ -70,10 +68,8 @@ const Home = () => {
       <section className="feature-strip">
         <div className="container">
           <div className="row g-4">
-            <div className="col-md-3 col-6"><div className="feature-item"><i className="bi bi-gift"></i><div><h6>Made with Love</h6><small>Every piece unique</small></div></div></div>
-            <div className="col-md-3 col-6"><div className="feature-item"><i className="bi bi-arrow-repeat"></i><div><h6>Easy Returns</h6><small>{settings.returns_days || 7}-day return policy</small></div></div></div>
-            <div className="col-md-3 col-6"><div className="feature-item"><i className="bi bi-gem"></i><div><h6>Handmade</h6><small>Handcrafted by artisans</small></div></div></div>
-            <div className="col-md-3 col-6"><div className="feature-item"><i className="bi bi-shield-check"></i><div><h6>Secure Payment</h6><small>100% safe UPI checkout</small></div></div></div>
+            <div className="col-md-6 col-6"><div className="feature-item"><i className="bi bi-gift"></i><div><h6>Made with Love</h6><small>Every piece unique</small></div></div></div>
+            <div className="col-md-6 col-6"><div className="feature-item"><i className="bi bi-gem"></i><div><h6>Handmade</h6><small>Handcrafted by artisans</small></div></div></div>
           </div>
         </div>
       </section>
