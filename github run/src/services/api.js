@@ -5,6 +5,7 @@
 import {
   STORE,
   CONTACT_EMAIL,
+  CONTACT_INSTAGRAM,
   CONTACT_PHONE,
   CONTACT_SUBJECT,
   CONTACT_WHATSAPP_NUMBER,
@@ -77,6 +78,8 @@ const settings = () => {
   const stored = seedStore(STORE.settings, seedSettings);
   const updated = {
     ...stored,
+    site_email: CONTACT_EMAIL,
+    instagram: CONTACT_INSTAGRAM,
     site_phone: CONTACT_PHONE,
     site_whatsapp: CONTACT_WHATSAPP_NUMBER,
     whatsapp: `https://wa.me/${CONTACT_WHATSAPP_NUMBER}`,

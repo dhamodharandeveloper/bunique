@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../services/api';
+import { CONTACT_INSTAGRAM } from '../services/mockData';
 
 const Footer = () => {
   const [categories, setCategories] = useState([]);
@@ -48,7 +49,7 @@ const Footer = () => {
               <h5 className="text-uppercase">B.unique</h5>
               <p>{settings.about_us || ''}</p>
               <div className="footer-social">
-                <a href={settings.instagram || '#'} aria-label="Instagram"><i className="bi bi-instagram"></i></a>
+                <a href={settings.instagram || CONTACT_INSTAGRAM} aria-label="Instagram"><i className="bi bi-instagram"></i></a>
                 <a href={settings.whatsapp || '#'} aria-label="WhatsApp"><i className="bi bi-whatsapp"></i></a>
               </div>
             </div>

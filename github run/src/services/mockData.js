@@ -11,6 +11,7 @@ export const CONTACT_EMAIL = 'b.unique.handmade.jewellry@gmail.com';
 export const CONTACT_SUBJECT = 'Contact Form Message';
 export const CONTACT_PHONE = '+91 8807883114';
 export const CONTACT_WHATSAPP_NUMBER = '918807883114';
+export const CONTACT_INSTAGRAM = 'https://www.instagram.com/b.unique.handmade.jewellery/';
 
 export const STORE = {
   users: 'bunique_demo_users',
@@ -108,7 +109,7 @@ export const seedSettings = {
   tax_percent: 0,
   returns_days: 7,
   facebook: '#',
-  instagram: '#',
+  instagram: CONTACT_INSTAGRAM,
   twitter: '#',
   youtube: '#',
   site_address: 'Chennai, Tamil Nadu, India',

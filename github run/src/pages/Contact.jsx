@@ -2,8 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import api from '../services/api';
 import PageBanner from '../components/PageBanner';
 import { useAuth } from '../context/AuthContext';
+import { CONTACT_EMAIL as CONTACT_RECIPIENT } from '../services/mockData';
 
-const CONTACT_RECIPIENT = 'b.unique.handmade.jewellry@gmail.com';
 const EMPTY_FORM = { name: '', email: '', subject: '', message: '' };
 const FIELD_ORDER = ['name', 'email', 'subject', 'message'];
 
