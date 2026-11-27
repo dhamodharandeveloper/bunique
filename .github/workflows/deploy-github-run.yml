@@ -28,6 +28,8 @@ jobs:
         working-directory: github run
       - run: npm run build
         working-directory: github run
+        env:
+          CI: false
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
