@@ -93,10 +93,7 @@ const Footer = () => {
         <div className="footer-bottom">
           <div className="container d-flex justify-content-between align-items-center flex-wrap gap-2">
             <p>&copy; {new Date().getFullYear()} B.unique Handmade Jewellery. All rights reserved.</p>
-            <div className="payment-icons">
-              <i className="bi bi-phone"></i>
-              <span className="small">UPI</span>
-            </div>
+
           </div>
         </div>
       </footer>

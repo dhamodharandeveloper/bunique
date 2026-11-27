@@ -5,7 +5,9 @@
 import {
   STORE,
   CONTACT_EMAIL,
+  CONTACT_PHONE,
   CONTACT_SUBJECT,
+  CONTACT_WHATSAPP_NUMBER,
   seedAdmins,
   seedBanners,
   seedCategories,
@@ -71,7 +73,17 @@ const products = () => seedStore(STORE.products, seedProducts);
 const rawCategories = () => seedStore(STORE.categories, seedCategories);
 const banners = () => seedStore(STORE.banners, seedBanners);
 const coupons = () => seedStore(STORE.coupons, seedCoupons);
-const settings = () => seedStore(STORE.settings, seedSettings);
+const settings = () => {
+  const stored = seedStore(STORE.settings, seedSettings);
+  const updated = {
+    ...stored,
+    site_phone: CONTACT_PHONE,
+    site_whatsapp: CONTACT_WHATSAPP_NUMBER,
+    whatsapp: `https://wa.me/${CONTACT_WHATSAPP_NUMBER}`,
+  };
+  save(STORE.settings, updated);
+  return updated;
+};
 const orders = () => seedStore(STORE.orders, seedOrders);
 const reviews = () => seedStore(STORE.reviews, seedReviews);
 const newsletter = () => seedStore(STORE.newsletter, seedNewsletter);

@@ -9,6 +9,8 @@ export const uid = (prefix = '') =>
 
 export const CONTACT_EMAIL = 'b.unique.handmade.jewellry@gmail.com';
 export const CONTACT_SUBJECT = 'Contact Form Message';
+export const CONTACT_PHONE = '+91 8807883114';
+export const CONTACT_WHATSAPP_NUMBER = '918807883114';
 
 export const STORE = {
   users: 'bunique_demo_users',
@@ -98,9 +100,9 @@ export const seedSettings = {
   site_name: 'B.unique',
   site_tagline: 'Handmade Jewellery',
   site_email: CONTACT_EMAIL,
-  site_phone: '+91 98765 43210',
-  site_whatsapp: '919876543210',
-  whatsapp: 'https://wa.me/919876543210',
+  site_phone: CONTACT_PHONE,
+  site_whatsapp: CONTACT_WHATSAPP_NUMBER,
+  whatsapp: `https://wa.me/${CONTACT_WHATSAPP_NUMBER}`,
   currency: '₹',
   currency_code: 'INR',
   tax_percent: 0,
@@ -133,10 +135,10 @@ const user = (config) => ({
 });
 
 export const seedUsers = [
-  user({ id: 1, name: 'Demo Customer', email: 'user@example.com', password: 'user@123', phone: '+91 98765 43210', address: '12, Lake View Road', city: 'Chennai', state: 'Tamil Nadu', zip: '600001' }),
-  user({ id: 2, name: 'Ananya Sharma', email: 'ananya@example.com', password: 'demo123', phone: '+91 98765 11223', city: 'Mumbai', state: 'Maharashtra', zip: '400001', ordersCount: 2, spent: 8798 }),
-  user({ id: 3, name: 'Priya Patel', email: 'priya@example.com', password: 'demo123', phone: '+91 98765 44556', city: 'Ahmedabad', state: 'Gujarat', zip: '380001', emailVerifiedAt: null, status: 'active' }),
-  user({ id: 4, name: 'Ritu Verma', email: 'ritu@example.com', password: 'demo123', phone: '+91 98765 77889', city: 'Delhi', state: 'Delhi', zip: '110001', status: 'banned' }),
+  user({ id: 1, name: 'Demo Customer', email: 'user@example.com', password: 'user@123', phone: CONTACT_PHONE, address: '12, Lake View Road', city: 'Chennai', state: 'Tamil Nadu', zip: '600001' }),
+  user({ id: 2, name: 'Ananya Sharma', email: 'ananya@example.com', password: 'demo123', phone: CONTACT_PHONE, city: 'Mumbai', state: 'Maharashtra', zip: '400001', ordersCount: 2, spent: 8798 }),
+  user({ id: 3, name: 'Priya Patel', email: 'priya@example.com', password: 'demo123', phone: CONTACT_PHONE, city: 'Ahmedabad', state: 'Gujarat', zip: '380001', emailVerifiedAt: null, status: 'active' }),
+  user({ id: 4, name: 'Ritu Verma', email: 'ritu@example.com', password: 'demo123', phone: CONTACT_PHONE, city: 'Delhi', state: 'Delhi', zip: '110001', status: 'banned' }),
 ];
 
 export const seedAdmins = [
@@ -187,7 +189,7 @@ export const seedOrders = [
     customerEmail: 'user@example.com',
     shippingName: 'Demo Customer',
     shippingEmail: 'user@example.com',
-    shippingPhone: '+91 98765 43210',
+    shippingPhone: CONTACT_PHONE,
     orderStatus: 'delivered',
     paymentMethod: 'upi',
     createdAt: daysAgo(25),
@@ -201,7 +203,7 @@ export const seedOrders = [
     customerEmail: 'user@example.com',
     shippingName: 'Demo Customer',
     shippingEmail: 'user@example.com',
-    shippingPhone: '+91 98765 43210',
+    shippingPhone: CONTACT_PHONE,
     orderStatus: 'shipped',
     paymentMethod: 'upi',
     createdAt: daysAgo(6),
@@ -215,7 +217,7 @@ export const seedOrders = [
     customerEmail: 'ananya@example.com',
     shippingName: 'Ananya Sharma',
     shippingEmail: 'ananya@example.com',
-    shippingPhone: '+91 98765 11223',
+    shippingPhone: CONTACT_PHONE,
     orderStatus: 'confirmed',
     paymentMethod: 'upi',
     discount: 429,
@@ -231,7 +233,7 @@ export const seedOrders = [
     customerEmail: 'ananya@example.com',
     shippingName: 'Ananya Sharma',
     shippingEmail: 'ananya@example.com',
-    shippingPhone: '+91 98765 11223',
+    shippingPhone: CONTACT_PHONE,
     orderStatus: 'pending',
     paymentMethod: 'upi',
     createdAt: daysAgo(0),

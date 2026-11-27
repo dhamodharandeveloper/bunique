@@ -230,7 +230,7 @@ const Contact = () => {
                 <p className="text-muted mb-4">We'd love to hear from you. Our team will get back to you as soon as possible.</p>
                 <div className="d-flex gap-3 mb-3"><div className="brand-icon" style={{width:'48px',height:'48px',fontSize:'20px'}}><i className="bi bi-geo-alt"></i></div><div><h6 className="mb-1">Address</h6><small className="text-muted">B.unique, Handmade Jewellery Studio<br />India</small></div></div>
                 <div className="d-flex gap-3 mb-3"><div className="brand-icon" style={{width:'48px',height:'48px',fontSize:'20px'}}><i className="bi bi-envelope"></i></div><div><h6 className="mb-1">Email</h6><small className="text-muted">{siteEmail}</small></div></div>
-                <div className="d-flex gap-3"><div className="brand-icon" style={{width:'48px',height:'48px',fontSize:'20px'}}><i className="bi bi-telephone"></i></div><div><h6 className="mb-1">Phone</h6><small className="text-muted">+91 XXXXX XXXXX</small></div></div>
+                <div className="d-flex gap-3"><div className="brand-icon" style={{width:'48px',height:'48px',fontSize:'20px'}}><i className="bi bi-telephone"></i></div><div><h6 className="mb-1">Phone</h6><small className="text-muted"><a href="tel:+918807883114" className="text-decoration-none text-muted">+91 8807883114</a></small></div></div>
               </div>
               <div className="profile-card">
                 <h6 className="mb-2">Business Hours</h6>

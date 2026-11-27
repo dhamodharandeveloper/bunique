@@ -61,7 +61,7 @@ const Register = () => {
             </div>
             <div className="mb-3">
               <label className="form-label">Phone Number</label>
-              <input type="tel" className="form-control" value={form.phone} onChange={e => setForm({...form, phone: e.target.value})} placeholder="+91 98765 43210" />
+              <input type="tel" className="form-control" value={form.phone} onChange={e => setForm({...form, phone: e.target.value})} placeholder="+91 8807883114" />
             </div>
             <div className="mb-3">
               <label className="form-label">Password</label>
